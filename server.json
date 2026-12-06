@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tierlistmaps/maps",
+  "title": "tierlistmaps",
+  "description": "Tier lists, 2x2 maps and maps of countries, made by your AI.",
+  "version": "0.3.0",
+  "websiteUrl": "https://tierlistmaps.com/mcp",
+  "icons": [
+    {
+      "src": "https://tierlistmaps.com/app-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://tierlistmaps.com/app-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tierlistmaps.com/mcp"
+    }
+  ]
+}

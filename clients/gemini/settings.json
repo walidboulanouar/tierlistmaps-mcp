@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tierlistmaps": {
+      "url": "https://tierlistmaps.com/mcp",
+      "type": "http"
+    }
+  }
+}

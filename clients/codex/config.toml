@@ -1,0 +1,5 @@
+# ~/.codex/config.toml (or run: codex mcp add tierlistmaps --url https://tierlistmaps.com/mcp)
+[mcp_servers.tierlistmaps]
+url = "https://tierlistmaps.com/mcp"
+# optional: run tierlistmaps tools without asking each time
+# default_tools_approval_mode = "approve"

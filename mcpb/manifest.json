@@ -1,0 +1,131 @@
+{
+  "manifest_version": "0.3",
+  "name": "tierlistmaps",
+  "display_name": "tierlistmaps",
+  "version": "0.3.0",
+  "description": "Tier lists, 2x2 maps and maps of countries, made by your AI.",
+  "long_description": "Ask Claude for a tier list, a 2x2 or positioning map, an alignment chart, a Venn diagram or a map of countries. tierlistmaps draws it with real logos (by website or a free image search) and gives back an edit link: open it, drag anything into place and download a PNG. Free, no account, no API key. This extension connects Claude Desktop to the hosted server at https://tierlistmaps.com/mcp through a small local bridge with no dependencies.",
+  "author": {
+    "name": "AY Automate",
+    "email": "walid@ayautomate.com",
+    "url": "https://tierlistmaps.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/walidboulanouar/tierlistmaps-mcp"
+  },
+  "homepage": "https://tierlistmaps.com/mcp",
+  "documentation": "https://github.com/walidboulanouar/tierlistmaps-mcp#readme",
+  "support": "https://github.com/walidboulanouar/tierlistmaps-mcp/issues",
+  "icon": "icon.png",
+  "icons": [
+    {
+      "src": "icon-16.png",
+      "size": "16x16"
+    },
+    {
+      "src": "icon-32.png",
+      "size": "32x32"
+    },
+    {
+      "src": "icon-128.png",
+      "size": "128x128"
+    },
+    {
+      "src": "icon-256.png",
+      "size": "256x256"
+    },
+    {
+      "src": "icon.png",
+      "size": "512x512"
+    }
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "create_map",
+      "description": "Create a tier list, 2x2, alignment chart, Venn diagram, map of countries or another format; returns the edit link"
+    },
+    {
+      "name": "add_items",
+      "description": "Add up to 150 items with logos by website, image URL, upload or a free image search"
+    },
+    {
+      "name": "upload_image",
+      "description": "Add one image as an item or as a free image on the canvas"
+    },
+    {
+      "name": "update_items",
+      "description": "Change items by id: label, logo, position, tier, geo fields"
+    },
+    {
+      "name": "remove_items",
+      "description": "Delete items by id"
+    },
+    {
+      "name": "set_layout",
+      "description": "Move many items at once, or back to the tray"
+    },
+    {
+      "name": "get_map",
+      "description": "Read a map and every item's position"
+    },
+    {
+      "name": "set_levels",
+      "description": "Shade countries or regions 0 to 4, or rate them on a labeled scale"
+    },
+    {
+      "name": "update_map",
+      "description": "Change the title, axes, tiers, rows, columns, colors and geo settings"
+    },
+    {
+      "name": "list_presets",
+      "description": "List ready-made maps and templates"
+    },
+    {
+      "name": "create_from_preset",
+      "description": "Start a map from a preset or a tierlistmaps.com/t/ template URL"
+    },
+    {
+      "name": "show_map",
+      "description": "Show the finished map as a card with Open and edit and Download PNG"
+    }
+  ],
+  "tools_generated": false,
+  "prompts_generated": false,
+  "keywords": [
+    "tier list",
+    "2x2",
+    "quadrant",
+    "positioning map",
+    "alignment chart",
+    "map",
+    "choropleth",
+    "charts",
+    "logos"
+  ],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://tierlistmaps.com/privacy"
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "tierlistmaps",
+  "description": "tierlistmaps.com for Claude Code: the MCP server and the skill for tier lists, 2x2 maps, alignment charts and maps of countries.",
+  "owner": {
+    "name": "AY Automate",
+    "email": "walid@ayautomate.com"
+  },
+  "plugins": [
+    {
+      "name": "tierlistmaps",
+      "source": "./plugins/tierlistmaps",
+      "description": "Make tier lists, 2x2 maps, alignment charts and maps of countries with logos, then open them to edit and download a PNG.",
+      "version": "0.3.0",
+      "category": "productivity",
+      "keywords": [
+        "tier list",
+        "2x2",
+        "quadrant",
+        "alignment chart",
+        "map",
+        "charts",
+        "mcp"
+      ]
+    }
+  ]
+}

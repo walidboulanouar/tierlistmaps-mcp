@@ -1,0 +1,129 @@
+{
+  "name": "tierlistmaps",
+  "version": "0.3.0",
+  "description": "Make tier lists, 2x2 maps, alignment charts and maps of countries with logos, shown as a card in the chat with a link to edit and download a PNG.",
+  "author": {
+    "name": "AY Automate",
+    "email": "walid@ayautomate.com",
+    "url": "https://tierlistmaps.com"
+  },
+  "homepage": "https://tierlistmaps.com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "tier list",
+    "ranking",
+    "2x2",
+    "quadrant",
+    "positioning map",
+    "alignment chart",
+    "venn diagram",
+    "map",
+    "choropleth",
+    "charts",
+    "logos"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "tierlistmaps",
+    "shortDescription": "Tier lists and maps in chat",
+    "longDescription": "tierlistmaps is a free, hosted MCP server for tier lists, 2x2 and positioning maps, alignment charts, Venn diagrams, maps of countries and over 20 more chart formats. Your AI creates the map, adds items by website (the server fetches each logo) or by a free image search, and hands you an edit link. Open it to drag anything into place and download a PNG. No account, no API key. In ChatGPT and Claude the finished map shows as a card in the chat. Maps stay 7 days after the last edit.",
+    "developerName": "AY Automate",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://tierlistmaps.com/mcp",
+    "supportURL": "https://github.com/walidboulanouar/tierlistmaps-mcp/issues",
+    "privacyPolicyURL": "https://tierlistmaps.com/privacy",
+    "termsOfServiceURL": "https://tierlistmaps.com/terms",
+    "defaultPrompt": [
+      "Make a tier list of the AI coding agents with their logos.",
+      "Put our competitors on a 2x2: self-serve to sales-led, cheap to premium.",
+      "Make a how cooked is your country map of Europe for remote work."
+    ],
+    "brandColor": "#C2410C",
+    "brandColorDark": "#E8590C",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Tier list with logos",
+              "prompt": "Make a tier list of the AI coding agents with their logos.",
+              "tools_triggered": [
+                "create_map",
+                "add_items",
+                "show_map"
+              ],
+              "expected_behavior": "Creates a tier list (mode tier), adds the agents with a domain each so the server fetches their logos, places them in tiers, then shows the map card with Open and edit and Download PNG, and gives the edit link."
+            },
+            {
+              "description": "2x2 positioning map",
+              "prompt": "Put the main project management tools on a 2x2: simple to powerful, cheap to expensive.",
+              "tools_triggered": [
+                "create_map",
+                "add_items",
+                "show_map"
+              ],
+              "expected_behavior": "Creates a quadrant map with the four axis labels, adds tools such as Asana, Trello, Jira, Linear and Notion with logos at x and y positions, then shows the card."
+            },
+            {
+              "description": "Map of countries",
+              "prompt": "Make a how cooked is your country map of Europe for remote work.",
+              "tools_triggered": [
+                "create_map",
+                "add_items",
+                "show_map"
+              ],
+              "expected_behavior": "Creates a geo map of Europe and adds one note card per country (or shades countries with set_levels), then shows the card."
+            },
+            {
+              "description": "Edit a template from a link",
+              "prompt": "Open tierlistmaps.com/t/fast-food-tier-list and rename the tiers to Daily, Weekly and Never.",
+              "tools_triggered": [
+                "create_from_preset",
+                "update_map",
+                "show_map"
+              ],
+              "expected_behavior": "Starts a new copy from the template URL (the template itself does not change), renames the tiers with update_map, then shows the card of the copy."
+            },
+            {
+              "description": "Alignment chart with pictures",
+              "prompt": "Make an alignment chart of the Marvel heroes.",
+              "tools_triggered": [
+                "create_map",
+                "add_items",
+                "show_map"
+              ],
+              "expected_behavior": "Creates a 3x3 grid (lawful to chaotic, good to evil), adds heroes with imageQuery so the server picks a free licensed picture or keeps a text tile, places each in a row and column, then shows the card."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Weather question, no chart asked",
+              "prompt": "What is the weather in Paris tomorrow?"
+            },
+            {
+              "description": "Writing task",
+              "prompt": "Write a short poem about autumn."
+            },
+            {
+              "description": "Explanation, no visual asked",
+              "prompt": "Explain how a binary search tree works."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: 12 tools for tier lists, 2x2 maps, alignment charts, Venn diagrams, maps of countries and section formats, with logos, an edit link and a map card."
+      }
+    }
+  }
+}

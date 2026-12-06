@@ -1,0 +1,37 @@
+---
+description: Make tier lists, 2x2 maps, alignment charts and maps of countries on tierlistmaps.com over MCP, then give the person an edit link.
+alwaysApply: false
+---
+
+# tierlistmaps
+
+Use the `tierlistmaps` MCP server (`https://tierlistmaps.com/mcp`) when the person asks for a tier list, to rank things, a 2x2 or quadrant chart, a positioning map, an alignment chart, or a map of countries such as a "how cooked is" map.
+
+Install this rule in a project, in one line:
+
+```
+mkdir -p .cursor/rules && curl -fsSL https://tierlistmaps.com/agents/cursor-rule.mdc -o .cursor/rules/tierlistmaps.mdc
+```
+
+If the server is missing, add it to `~/.cursor/mcp.json` and reload:
+
+```json
+{ "mcpServers": { "tierlistmaps": { "url": "https://tierlistmaps.com/mcp" } } }
+```
+
+## Flow
+
+1. `create_map({title, mode})`. Modes: `tier`, `quadrant` (2x2), `grid` (alignment chart), `venn`, `geo` (countries), and section formats such as `starter`, `bingo`, `marketmap`. Keep the returned `editToken`.
+2. `add_items({mapId, token, items})`, up to 150 per call. Give each item a `domain` (for example `linear.app`) and the server stores its logo. For things with no website use `imageQuery`. Place items with `tier`, `x` and `y` (-1 to 1), `row` and `col`, or `country`; leave the position out to put them in the tray.
+3. `update_map` for the title, axes, tiers or labels. `set_levels` shades countries 0 to 4 on geo maps.
+4. `show_map({mapId, token})` once at the end, then give the person the `editUrl`. They drag things into place and download a PNG.
+
+To start from a template, call `create_from_preset` with a URL such as `https://tierlistmaps.com/t/fast-food-tier-list`.
+
+Limits: 300 items per map, 2 MB per image, 300 tool calls per hour per address. Maps are deleted 7 days after the last edit.
+
+## Example prompts
+
+- Make a tier list of the npm packages in this repo's package.json, with their logos.
+- Put the databases we considered on a 2x2: easy to hard to run, cheap to expensive.
+- Make an alignment chart of our team's coding habits from this repo's git log.

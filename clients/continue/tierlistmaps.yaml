@@ -1,0 +1,7 @@
+name: tierlistmaps
+version: 0.3.0
+schema: v1
+mcpServers:
+  - name: tierlistmaps
+    type: streamable-http
+    url: https://tierlistmaps.com/mcp

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tierlistmaps": {
+      "type": "streamableHttp",
+      "url": "https://tierlistmaps.com/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

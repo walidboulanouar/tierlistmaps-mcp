@@ -1,0 +1,23 @@
+{
+  "name": "tierlistmaps",
+  "version": "0.3.0",
+  "description": "Make tier lists, 2x2 maps, alignment charts and maps of countries with logos on tierlistmaps.com, then open them to edit and download a PNG.",
+  "author": {
+    "name": "AY Automate",
+    "email": "walid@ayautomate.com",
+    "url": "https://tierlistmaps.com"
+  },
+  "homepage": "https://tierlistmaps.com/mcp",
+  "repository": "https://github.com/walidboulanouar/tierlistmaps-mcp",
+  "license": "MIT",
+  "keywords": [
+    "tier list",
+    "2x2",
+    "quadrant",
+    "positioning map",
+    "alignment chart",
+    "map",
+    "charts",
+    "mcp"
+  ]
+}

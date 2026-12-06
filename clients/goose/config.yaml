@@ -1,0 +1,8 @@
+# Add under the extensions: key of ~/.config/goose/config.yaml
+extensions:
+  tierlistmaps:
+    enabled: true
+    name: tierlistmaps
+    type: streamable_http
+    uri: https://tierlistmaps.com/mcp
+    timeout: 300

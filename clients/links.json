@@ -1,0 +1,10 @@
+{
+  "cursor_deeplink": "cursor://anysphere.cursor-deeplink/mcp/install?name=tierlistmaps&config=eyJ1cmwiOiJodHRwczovL3RpZXJsaXN0bWFwcy5jb20vbWNwIn0%3D",
+  "cursor_web": "https://cursor.com/install-mcp?name=tierlistmaps&config=eyJ1cmwiOiJodHRwczovL3RpZXJsaXN0bWFwcy5jb20vbWNwIn0%3D",
+  "vscode": "vscode:mcp/install?%7B%22name%22%3A%22tierlistmaps%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//tierlistmaps.com/mcp%22%7D",
+  "vscode_web": "https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tierlistmaps%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%2F%2Ftierlistmaps.com%2Fmcp%2522%257D",
+  "vscode_insiders_web": "https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tierlistmaps%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%2F%2Ftierlistmaps.com%2Fmcp%2522%257D",
+  "vscode_cli": "code --add-mcp '{\"name\":\"tierlistmaps\",\"type\":\"http\",\"url\":\"https://tierlistmaps.com/mcp\"}'",
+  "lmstudio": "lmstudio://add_mcp?name=tierlistmaps&config=eyJ0aWVybGlzdG1hcHMiOnsidXJsIjoiaHR0cHM6Ly90aWVybGlzdG1hcHMuY29tL21jcCJ9fQ%3D%3D",
+  "goose": "goose://extension?url=https%3A%2F%2Ftierlistmaps.com%2Fmcp&type=streamable_http&id=tierlistmaps&name=tierlistmaps&description=Tier+lists%2C+2x2+maps+and+maps+of+countries"
+}

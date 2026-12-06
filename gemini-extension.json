@@ -1,0 +1,12 @@
+{
+  "name": "tierlistmaps",
+  "version": "0.3.0",
+  "description": "Tier lists, 2x2 maps and maps of countries, made by your AI.",
+  "mcpServers": {
+    "tierlistmaps": {
+      "url": "https://tierlistmaps.com/mcp",
+      "type": "http"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
