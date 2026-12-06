@@ -41,10 +41,10 @@ tier list, ranking, 2x2 matrix, quadrant chart, positioning map, alignment chart
 
 ## Screenshots (in this order)
 
-1. `assets/screenshots/tier-list.png`: AI coding agents tier list, made over MCP
-2. `assets/screenshots/2x2-map.png`: where the AI coding agents sit, made over MCP
-3. `assets/screenshots/geo-map.png`: how Europe says no in sales, a map of countries made over MCP
-4. `assets/screenshots/card-harness.png`: the map card with Open and edit and Download PNG, drawn by an MCP Apps host test page
+1. Tier list (`assets/screenshots/tier-list.png`): AI coding agents, made over MCP
+2. 2x2 (`assets/screenshots/2x2-map.png`): where the AI coding agents sit, made over MCP
+3. Map of countries (`assets/screenshots/geo-map.png`): how Europe says no in sales, made over MCP
+4. Card (`assets/screenshots/card-harness.png`): the map card with Open and edit and Download PNG, drawn by an MCP Apps host test page
 
 Demo: `assets/demo.gif` (an agent fills a "how cooked is your stack" 2x2 over MCP while the edit link is open, then a person drags one logo and downloads the PNG).
 
