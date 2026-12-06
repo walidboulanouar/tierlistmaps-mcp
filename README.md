@@ -194,13 +194,13 @@ On 6 Dec 2026 from macOS:
 
 | Client | Version | How | Result |
 |---|---|---|---|
-| Claude Code | 2.1.334 | `claude plugin marketplace add walidboulanouar/tierlistmaps-mcp`, `claude plugin install tierlistmaps@tierlistmaps`, then a headless prompt (`claude -p`) | server connected, skill loaded, tool calls answered |
-| Codex CLI | 0.172.0 | `codex mcp add tierlistmaps --url ...`, then `codex exec` | see [TESTING.md](TESTING.md) |
-| Gemini CLI | 0.70.0 | `.gemini/settings.json` with `httpUrl`, then `gemini -p` | see [TESTING.md](TESTING.md) |
-| Cursor CLI | 2025.09.12 | `.cursor/mcp.json`, then `cursor-agent -p` | see [TESTING.md](TESTING.md) |
-| Claude Desktop extension | mcpb 2.1.2 | `mcpb validate` and `mcpb pack`; the bridge run over stdio against the live server (`initialize`, `tools/list`) | 12 tools listed |
+| Claude Code | 2.1.334 | plugin from GitHub (`marketplace add`, `install`), then `claude -p` | server connected, skill loaded, tool call answered |
+| Codex CLI | 0.172.0 | `codex mcp add`, then `codex exec` | map made: `create_map`, `add_items`, `show_map` |
+| Gemini CLI | 0.70.0 | `gemini mcp add`, `gemini extensions install`, then `gemini -p` | map made, edit link returned |
+| Cursor CLI | 2025.09.12 | `.cursor/mcp.json`, `cursor-agent mcp list-tools` | 12 tools listed (CLI not signed in, no prompt run) |
+| Claude Desktop extension | mcpb 2.1.2 | `mcpb validate`, `mcpb pack`, bridge over stdio | 12 tools listed |
 
-The other configs follow each client's documented format and were not run here (no install of that client on the test machine).
+Details: [TESTING.md](TESTING.md). The other configs follow each client's documented format and were not run here (no install of that client on the test machine).
 
 ## Tools
 
