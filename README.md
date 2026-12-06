@@ -259,6 +259,7 @@ The server also serves one UI resource, `ui://tierlistmaps/map-card-v1.html`, th
 | `.vscode/mcp.json`, `.mcp.json` | Workspace configs for VS Code and Claude Code |
 | `gemini-extension.json`, `GEMINI.md` | The Gemini CLI extension |
 | `server.json` | The entry in the official MCP registry |
+| `llms-install.md` | Install steps written for AI agents (Cline reads it) |
 | `listing/` | Listing copy in 3 lengths, tags and categories, used on every directory |
 | `chatgpt-app/` | The ChatGPT app submission package |
 | `assets/` | Logo from 16 to 512 px, screenshots, demo GIF |

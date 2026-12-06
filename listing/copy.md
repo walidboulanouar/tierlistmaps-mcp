@@ -37,7 +37,7 @@ tier list, ranking, 2x2 matrix, quadrant chart, positioning map, alignment chart
 
 ## Logo
 
-`assets/logo/tierlistmaps-<size>.png` at 16, 32, 48, 64, 128, 256 and 512 px (PNG, square, rounded dark tile). Hosted: https://tierlistmaps.com/app-512.png and https://tierlistmaps.com/app-192.png.
+`assets/logo/tierlistmaps-<size>.png` at 16, 32, 48, 64, 128, 256, 400 and 512 px (PNG, square, rounded dark tile). Hosted: https://tierlistmaps.com/app-512.png and https://tierlistmaps.com/app-192.png.
 
 ## Screenshots (in this order)
 
