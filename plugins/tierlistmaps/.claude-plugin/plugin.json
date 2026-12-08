@@ -1,7 +1,7 @@
 {
   "name": "tierlistmaps",
-  "version": "0.3.0",
-  "description": "Make tier lists, 2x2 maps, alignment charts and maps of countries with logos on tierlistmaps.com, then open them to edit and download a PNG.",
+  "version": "0.4.0",
+  "description": "Make tier lists, 2x2 maps, alignment charts and maps of countries with logos on tierlistmaps.com, then open them to edit and download a PNG. Includes 20 one-prompt skills: a tier list from any page, a competitor 2x2, a map from a CSV, a stream overlay and more.",
   "author": {
     "name": "AY Automate",
     "email": "walid@ayautomate.com",
