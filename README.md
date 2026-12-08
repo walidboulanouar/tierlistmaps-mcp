@@ -33,14 +33,14 @@ This repository holds the client packaging: the Claude Code plugin, the Claude D
 
 Every client points at the same URL, `https://tierlistmaps.com/mcp`. Pick yours.
 
-### Claude Code (plugin: server and skill)
+### Claude Code (plugin: server and 21 skills)
 
 ```
 /plugin marketplace add walidboulanouar/tierlistmaps-mcp
 /plugin install tierlistmaps@tierlistmaps
 ```
 
-From a shell: `claude plugin marketplace add walidboulanouar/tierlistmaps-mcp` then `claude plugin install tierlistmaps@tierlistmaps`. The plugin adds the MCP server and the `tierlistmaps` skill, which tells Claude when to make a map and how to fill it.
+From a shell: `claude plugin marketplace add walidboulanouar/tierlistmaps-mcp` then `claude plugin install tierlistmaps@tierlistmaps`. The plugin adds the MCP server, the `tierlistmaps` skill, which tells Claude when to make a map and how to fill it, and 20 one-prompt skills from [tierlistmaps-skills](https://github.com/walidboulanouar/tierlistmaps-skills): a tier list from any page, a competitor 2x2 from a domain, a map from a CSV, an alignment chart with a crowd vote, a stream overlay, a LinkedIn carousel and more ([gallery](https://tierlistmaps.com/skills)). Already installed? `claude plugin marketplace update tierlistmaps` then `claude plugin update tierlistmaps@tierlistmaps`.
 
 Server only: `claude mcp add --transport http tierlistmaps https://tierlistmaps.com/mcp`
 
@@ -253,7 +253,7 @@ The server also serves one UI resource, `ui://tierlistmaps/map-card-v1.html`, th
 | Path | What |
 |---|---|
 | `.claude-plugin/marketplace.json` | The Claude Code marketplace (`tierlistmaps`) |
-| `plugins/tierlistmaps/` | The Claude Code plugin: `.mcp.json` and the `tierlistmaps` skill |
+| `plugins/tierlistmaps/` | The Claude Code plugin (0.4.0): `.mcp.json`, the `tierlistmaps` skill and the 20 skills copied by `scripts/sync-skills.sh` from tierlistmaps-skills. The server and the other packages stay on 0.3.0 |
 | `mcpb/` | The Claude Desktop extension: manifest, icons and the stdio bridge. `scripts/build-mcpb.sh` builds `dist/tierlistmaps-<version>.mcpb` |
 | `clients/` | Configs for Cursor, VS Code, Windsurf, Cline, Zed, Continue, Goose, Codex, Gemini CLI, LM Studio; `clients/links.json` has every install link |
 | `.vscode/mcp.json`, `.mcp.json` | Workspace configs for VS Code and Claude Code |
